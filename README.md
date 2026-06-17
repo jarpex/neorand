@@ -12,6 +12,8 @@ The code includes hardware profiling specifically tailored for the **NVIDIA Tesl
 
 > **Fun Fact:** The logic was heavily tested on a consumer GTX 1080 Ti at home. Since the fully unlocked GP100 (P100) and GP102 (1080 Ti) share the same 3584 FP32 CUDA cores, the consumer card served as a perfect, accessible sandbox for debugging before deploying to the FP64-heavy scientific cluster.
 
+> **Another Fun Fact**: The copyright header in kernel.cu still reads v0.4.2. A classic reminder that updating version strings in every single file was the last priority before the 2019 deadline. The actual compiled release is v0.6.56.
+
 _Note: As a legacy v0.6.56 release, it contains known performance anti-patterns by modern standards (such as initializing `curandState` inside the kernel). It is provided "as-is" for historical and archival purposes._
 
 ## Features (circa 2019)
